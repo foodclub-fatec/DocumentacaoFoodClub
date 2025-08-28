@@ -101,6 +101,46 @@ Com base nos dados coletados em pesquisas, foi possível montar um protótipo de
 
 As documentações deste projeto possuem mais detalhes do planejamento e da arquitetura do software. Elas podem ser acessadas pelos links: [Documentação do projeto](https://github.com/user-attachments/files/17894084/Projeto.Interdisciplinar.-.FoodClub.pdf) E [Documentação ihc](https://www.figma.com/proto/4uxN0iR5oVJuGYjuRZjTRc/PII---teste?node-id=44-14&t=S29QzT4LJsbFp4Ll-1).
 
+## Requisitos Funcionais
+
+| Nome do Requisito | Descrição | Tela Associada |
+|---|---|---|
+| RF1 | Os usuários devem poder acessar a tela de cadastro para criar uma conta. | Tela Inicial |
+| RF2 | A tela de cadastro deve conter um formulário para inserir informações pessoais. | Tela de Cadastro |
+| RF3 | Os usuários devem ter a opção de recuperar a senha esquecida. | Tela de Login |
+| RF4 | Os usuários devem poder navegar entre as telas do app, utilizando menus ou botões. | Todas as Telas |
+| RF5 | Os usuários logados devem poder acessar a tela inicial do aplicativo. | Tela Inicial |
+| RF6 | O Restaurante deve cadastrar o cardápio para que a Empresa e os Funcionários visualizem. | Tela do Restaurante |
+| RF7 | O Restaurante deve disponibilizar o cardápio para visualização pela Empresa. | Tela do Restaurante |
+| RF8 | O Funcionário deve visualizar os pratos do cardápio selecionado pela Empresa. | Tela de Escolha dos Pratos |
+| RF9 | Deve haver uma função de busca de Restaurantes no app. | Tela de Restaurantes |
+| RF10 | Deve haver uma função de busca de Empresas no app. | Tela de Empresas |
+| RF11 | Empresas registradas devem poder adicionar avaliações aos Restaurantes. | Tela do Restaurante |
+| RF12 | Deve haver uma opção para que a Empresa finalize o pedido. | Tela de Fazer Pedido |
+| RF13 | Deve haver uma funcionalidade para os Funcionários escolherem os pratos. | Tela de Escolha dos Pratos |
+| RF14 | Os Funcionários devem visualizar os pratos disponíveis. | Tela de Escolha dos Pratos |
+
+
+
+
+## Requisitos Não Funcionais
+
+| Nome do Requisito | Descrição | Tela Associada |
+|---|---|---|
+| RNF1 | O sistema deve ser capaz de lidar com 100.000 usuários simultâneos. | Todas as Telas |
+| RNF2 | O aplicativo deve ser compatível com os sistemas Android (versão 14+). | Todas as Telas |
+| RNF3 | O layout deve se adaptar a diferentes tamanhos de tela (celulares pequenos, médios e tablets). | Todas as Telas |
+| RNF4 | A interface deve ser simples, amigável e de fácil navegação para usuários mobile. | Todas as Telas |
+| RNF5 | O sistema deve ser modular e de fácil manutenção por parte da equipe técnica. | Todas as Telas |
+| RNF6 | Atualizações devem ser realizadas com o mínimo de impacto ao usuário final (preferencialmente com suporte a atualizações OTA, como CodePush). | Todas as Telas |
+| RNF7 | O sistema deve estar em conformidade com a LGPD, protegendo os dados dos usuários. | Todas as Telas |
+| RNF8 | O sistema deve ser capaz de lidar com falhas sem interromper totalmente os serviços. | Todas as Telas |
+| RNF9 | O banco de dados deve ser otimizado para garantir rapidez nas operações do aplicativo. | Todas as Telas |
+| RNF10 | O sistema deve permitir fácil manutenção e atualização futura. | Todas as Telas |
+| RNF11 | Deve haver mecanismos de controle para garantir que apenas usuários autorizados acessem certas funcionalidades. | Todas as Telas |
+| RNF12 | O tempo de resposta do servidor deve ser inferior a 200 ms. | Todas as Telas |
+| RNF13 | Implementar caching local no dispositivo (ex: AsyncStorage, SQLite) para melhorar a performance. | Todas as Telas |
+
 #### ⚙️ Documentação Técnica - Execução Local do Projeto
 
 Este subtópico contém instruções específicas para desenvolvedores que desejam executar o backend do projeto localmente. Inclui:
